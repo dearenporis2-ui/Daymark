@@ -1,13 +1,18 @@
-# AXIS Tracker
+# Daymark
 
-A small installable PWA for personal tasks and workout logs. It stores your data in this browser on this device, so no account or backend is needed.
+A small installable PWA for personal tasks and workout tracking. Firebase Authentication supports email and Google sign-in; Realtime Database stores each account's data separately. The app also keeps a local copy for offline access.
 
 ## Run locally
 
-From this folder, start a local web server:
+Install dependencies and start Vite:
 
-```powershell
-py -m http.server 5173
+```sh
+npm install
+npm run dev
 ```
 
-Then open http://localhost:5173 in your browser. Use the browser's Install app option to add AXIS to your desktop or phone. The app shell is cached for offline use after the first visit. Task and workout data stays in the browser that created it.
+Open the local address Vite prints. To create the static production build, run `npm run build`; the deployable files are written to `dist/`.
+
+## Firebase setup
+
+Enable Email/Password and Google under Firebase Authentication → Sign-in method. Create a Realtime Database and deploy the rules in `database.rules.json` with `firebase deploy --only database --project daymark-bd61d`. Add the local and deployed hostnames under Authentication → Settings → Authorized domains.

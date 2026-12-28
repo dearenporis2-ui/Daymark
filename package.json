@@ -1,0 +1,26 @@
+{
+  "name": "daymark",
+  "version": "1.0.0",
+  "description": "Daymark — a focused space to track your tasks and training.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearenporis2-ui/Daymark.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dearenporis2-ui/Daymark/issues"
+  },
+  "homepage": "https://github.com/dearenporis2-ui/Daymark#readme",
+  "dependencies": {
+    "firebase": "^13.5.1",
+    "vite": "^8.4.6"
+  }
+}
