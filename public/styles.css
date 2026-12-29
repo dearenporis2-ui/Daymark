@@ -160,6 +160,12 @@ button{ -webkit-tap-highlight-color:transparent; }
 .day-editor-row{display:grid;grid-template-columns:16px 70px minmax(0,1fr);align-items:center;gap:9px;min-height:45px;padding:4px 0;border-bottom:1px solid rgba(172,172,174,.11)}
 .day-editor-row:last-child{border-bottom:0}.day-editor-name{margin:0;color:#d4d4d6;font-size:10px;cursor:pointer}.day-editor-row .custom-select{margin:0}.day-editor-row .select-trigger{min-height:34px;padding:7px 9px;font-size:10px}.day-editor-row .select-menu{max-height:250px}.schedule-dialog form{max-height:min(86dvh,720px);overflow:auto;overscroll-behavior:contain}.schedule-dialog .schedule-options{display:block}.schedule-day-session{display:block}
 .training-day-session{max-width:100%;min-height:12px;color:#c6c6c8;font-size:7px;line-height:1.1;text-align:center;overflow-wrap:anywhere}
+.schedule-options .day-editor-row label{min-height:0;padding:0;border:0;background:none}
+.schedule-focus{width:100%;min-width:0;min-height:36px;padding:7px 9px;font-size:12px}
+.schedule-focus:disabled{opacity:.42;cursor:not-allowed}
+.session-mix-row{grid-template-columns:minmax(76px,1fr) minmax(40px,1fr) 18px}
+.session-mix-name{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:600px){.training-week{grid-template-columns:repeat(4,minmax(0,1fr))}.training-day-session{font-size:9px;min-height:14px}.schedule-focus{font-size:16px;min-height:40px}.day-editor-row{min-height:48px}}
 @media(max-width:600px){.day-editor-row{grid-template-columns:16px 60px minmax(0,1fr);gap:8px;min-height:42px}.schedule-dialog .modal-head{margin-bottom:18px}.schedule-intro{font-size:9px;margin-bottom:12px}.day-editor-row .select-trigger{min-height:32px}.training-day-session{font-size:6px;min-height:14px}}
 
 
